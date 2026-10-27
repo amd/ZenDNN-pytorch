@@ -2297,7 +2297,8 @@
 
 - func: _embedding_bag_forward_only(Tensor weight, Tensor indices, Tensor offsets, bool scale_grad_by_freq=False, int mode=0, bool sparse=False, Tensor? per_sample_weights=None, bool include_last_offset=False, int padding_idx=-1) -> (Tensor, Tensor, Tensor, Tensor)
   dispatch:
-    CPU: _embedding_bag_forward_only_cpu
+    CPU: _mkldnn_embedding_bag_forward_only_cpu
+    MkldnnCPU: _mkldnn_embedding_bag_forward_only_cpu
     CUDA: _embedding_bag_forward_only_cuda
     MPS: _embedding_bag_forward_only_mps
     XPU: _embedding_bag_forward_only_xpu
@@ -2320,7 +2321,8 @@
 
 - func: _embedding_bag(Tensor weight, Tensor indices, Tensor offsets, bool scale_grad_by_freq=False, int mode=0, bool sparse=False, Tensor? per_sample_weights=None, bool include_last_offset=False, int padding_idx=-1) -> (Tensor, Tensor, Tensor, Tensor)
   dispatch:
-    CPU: _embedding_bag_cpu
+    CPU: _mkldnn_embedding_bag_cpu
+    MkldnnCPU: _mkldnn_embedding_bag_cpu
     CUDA: _embedding_bag_cuda
     MPS: _embedding_bag_mps
     XPU: _embedding_bag_xpu
