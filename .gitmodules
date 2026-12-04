@@ -57,7 +57,7 @@
 [submodule "third_party/ideep"]
     ignore = dirty
     path = third_party/ideep
-    url = https://github.com/AMD-Zenai/ideep
+    url = https://github.com/amd/ZenDNN-ideep
 	branch = embag_harness
 [submodule "third_party/gemmlowp/gemmlowp"]
     ignore = dirty
